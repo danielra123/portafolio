@@ -152,6 +152,18 @@ export const skillCategories: SkillCategory[] = [
 
 export const projects: Project[] = [
   {
+    title: "Autoscope — Escáner automotriz",
+    context: "Aplicación web para identificar vehículos desde la cámara y consultar referencias técnicas del mercado colombiano.",
+    liveUrl: "https://detector-de-autos.vercel.app/",
+    bullets: [
+      "Implementé detección local de categorías de vehículos con TensorFlow.js y COCO-SSD, además de identificación opcional de marca y modelo a partir de un recorte de imagen.",
+      "Integré consultas a fuentes automotrices oficiales y especializadas para reunir datos técnicos con sus enlaces de referencia; los datos no verificados se mantienen como pendientes.",
+      "Desarrollé flujos de consulta desde la cámara y selección manual de vehículo, con una interfaz adaptable a móviles y escritorio.",
+    ],
+    technologies: ["React", "TypeScript", "Vite", "TensorFlow.js", "COCO-SSD", "Gemini", "Tavily", "Vercel"],
+    repository: "https://github.com/danielra123/detector-de-autos",
+  },
+  {
     title: "DataInsight Dashboard",
     context: "Convierte archivos CSV en indicadores y visualizaciones para revisar la calidad de los datos, identificar patrones y apoyar decisiones.",
     liveUrl: "https://datainsight-dashboard.vercel.app/",
