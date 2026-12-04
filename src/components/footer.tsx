@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { identity, socialLinks } from "@/data/portfolio";
 
 export function Footer() {
@@ -30,7 +31,7 @@ export function Footer() {
             ))}
           </div>
 
-          <a
+          <Link
             href="/#top"
             aria-label="Volver arriba"
             className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-border bg-surface px-3 text-xs font-semibold text-muted hover:border-accent hover:text-foreground active:scale-95 transition-all"
@@ -39,7 +40,7 @@ export function Footer() {
             <svg className="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
               <path strokeLinecap="round" strokeLinejoin="round" d="M5 10l7-7m0 0l7 7m-7-7v18" />
             </svg>
-          </a>
+          </Link>
         </div>
 
         <div className="mt-8 pt-6 border-t border-border/40 text-center text-xs text-muted">

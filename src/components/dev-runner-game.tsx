@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, useCallback } from "react";
+import Link from "next/link";
 import { Reveal } from "@/components/reveal";
 import { SectionHeading } from "@/components/section-heading";
 
@@ -853,13 +854,13 @@ export function DevRunnerGame() {
                       >
                         Jugar de nuevo
                       </button>
-                      <a
+                      <Link
                         href="/#contacto"
                         onClick={() => setIsExpanded(false)}
                         className="inline-flex h-10 sm:h-11 items-center justify-center rounded-xl bg-accent px-4 text-xs sm:text-sm font-semibold text-accent-foreground shadow-lg shadow-accent/30 active:scale-95 transition-all"
                       >
                         Volver al portafolio
-                      </a>
+                      </Link>
                     </div>
                   </div>
                 )}
