@@ -132,6 +132,33 @@ body {
   }
 }
 
+.intro-name {
+  animation: intro-name-enter 700ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+
+.intro-divider {
+  animation: intro-divider-enter 500ms 180ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+
+.intro-title {
+  animation: intro-title-enter 500ms 300ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+
+@keyframes intro-name-enter {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes intro-divider-enter {
+  from { opacity: 0; transform: scaleX(0.35); }
+  to { opacity: 1; transform: scaleX(1); }
+}
+
+@keyframes intro-title-enter {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .glass-card,
   .glass-card:hover {
@@ -222,37 +249,6 @@ body {
   stroke-linecap: round;
 }
 
-.seasonal-name-accent {
-  width: 0.68em;
-  height: 0.68em;
-  flex: 0 0 auto;
-  margin-left: 0.35em;
-  animation: seasonal-name-arrive 520ms ease-out both;
-}
-
-.seasonal-name-accent-holiday {
-  color: #c4a76a;
-}
-
-.seasonal-name-accent-halloween {
-  color: #c97848;
-}
-
-@keyframes seasonal-name-arrive {
-  0% {
-    opacity: 0;
-    transform: scale(0.55) rotate(-35deg);
-  }
-  70% {
-    opacity: 1;
-    transform: scale(1.12) rotate(8deg);
-  }
-  100% {
-    opacity: 0.9;
-    transform: scale(1) rotate(0);
-  }
-}
-
 @media (max-width: 640px) {
   .seasonal-corner {
     top: 4.1rem;
@@ -263,7 +259,9 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .seasonal-name-accent {
+  .intro-name,
+  .intro-divider,
+  .intro-title {
     animation: none;
   }
 }

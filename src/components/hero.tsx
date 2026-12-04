@@ -5,10 +5,7 @@ export function Hero() {
     <section id="hero" aria-label="Presentación" className="relative overflow-hidden py-14 sm:py-20 lg:py-24">
       <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-[minmax(0,1fr)_320px] lg:gap-16">
         <div className="order-1 text-center sm:text-left lg:order-1">
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">
-            Desarrollo de software <span className="px-1 text-muted">/</span> Datos y analítica
-          </p>
-          <h1 className="mt-4 text-4xl font-bold leading-tight tracking-tight text-foreground sm:text-5xl lg:text-6xl">
+          <h1 className="text-4xl font-bold leading-tight tracking-tight text-foreground sm:text-5xl lg:text-6xl">
             {identity.name}
           </h1>
           <p className="mt-4 text-lg font-medium text-muted sm:text-xl">
