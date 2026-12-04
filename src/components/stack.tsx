@@ -76,7 +76,7 @@ export function Stack() {
         <Reveal>
           <SectionHeading
             eyebrow="Habilidades Técnicas"
-            description="Tecnologías, frameworks, herramientas y metodologías que utilizo en el ciclo de vida del software."
+            description="Tecnologías y prácticas que aplico al desarrollo de software y al trabajo con datos."
           >
             Stack & Competencias
           </SectionHeading>

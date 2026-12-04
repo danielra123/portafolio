@@ -20,7 +20,6 @@ export type Identity = {
   github: string;
   languages: string;
   availability: string;
-  cvHref: string;
 };
 
 export type SkillCategory = {
@@ -60,24 +59,41 @@ export const identity: Identity = {
   github: "https://github.com/danielra123",
   languages: "Español nativo, Inglés B1",
   availability: "Bogotá, Colombia · Disponibilidad inmediata para trabajo remoto y presencial",
-  cvHref: "/CV-Daniel-Ramirez.pdf",
 };
 
+export type CvOption = {
+  label: string;
+  shortLabel: string;
+  href: string;
+};
+
+export const cvOptions: CvOption[] = [
+  {
+    label: "Desarrollo de software",
+    shortLabel: "CV · Software",
+    href: "/CV-Daniel-Ramirez.pdf",
+  },
+  {
+    label: "Datos e ingeniería de datos",
+    shortLabel: "CV · Datos",
+    href: "/CV-Daniel-Ramirez-Datos.pdf",
+  },
+];
+
 export const heroPitch: string[] = [
-  "Ingeniero de Sistemas titulado con enfoque Full Stack y experiencia práctica en el análisis, diseño, desarrollo y mantenimiento de aplicaciones de software.",
-  "Orientado a construir soluciones funcionales, mantenibles y alineadas con las necesidades del negocio, con capacidad de aprendizaje, adaptación y trabajo colaborativo en equipo.",
+  "Combino desarrollo de aplicaciones, APIs y bases de datos con procesamiento y visualización de datos. En DataInsight, construí un flujo para analizar archivos CSV con Python y Pandas.",
+  "Quiero seguir desarrollándome en ciencia de datos y crear productos confiables que conviertan información en decisiones, respaldados por ingeniería de software.",
 ];
 
 export const aboutText: string =
-  "Ingeniero de Sistemas titulado, con experiencia práctica en el análisis, diseño, desarrollo y mantenimiento de aplicaciones de software, con enfoque Full Stack. Perfil orientado a construir soluciones funcionales, mantenibles y alineadas con las necesidades del negocio, con capacidad de aprendizaje, adaptación a diferentes entornos y arquitecturas, y trabajo colaborativo en equipo. Interés en seguir consolidando mi trayectoria profesional y en la mejora continua de mis competencias técnicas.";
+  "Soy Ingeniero de Sistemas con experiencia práctica en desarrollo full stack, APIs y bases de datos relacionales. En proyectos académicos y profesionales, he trabajado con indicadores y dashboards, consolidación de información y análisis de archivos CSV con Python y Pandas. Mi perfil conecta ingeniería de software con analítica de datos; ahora estoy ampliando mi formación en ciencia de datos.";
 
 export const navLinks: NavLink[] = [
   { href: "#sobre-mi", label: "Sobre mí" },
-  { href: "#stack", label: "Stack" },
+  { href: "#stack", label: "Tecnologías" },
   { href: "#proyectos", label: "Proyectos" },
   { href: "#experiencia", label: "Experiencia" },
   { href: "#educacion", label: "Educación" },
-  { href: "#juego", label: "Arcade" },
   { href: "#contacto", label: "Contacto" },
 ];
 
@@ -152,18 +168,6 @@ export const skillCategories: SkillCategory[] = [
 
 export const projects: Project[] = [
   {
-    title: "Autoscope — Escáner automotriz",
-    context: "Aplicación web para identificar vehículos desde la cámara y consultar referencias técnicas del mercado colombiano.",
-    liveUrl: "https://detector-de-autos.vercel.app/",
-    bullets: [
-      "Implementé detección local de categorías de vehículos con TensorFlow.js y COCO-SSD, además de identificación opcional de marca y modelo a partir de un recorte de imagen.",
-      "Integré consultas a fuentes automotrices oficiales y especializadas para reunir datos técnicos con sus enlaces de referencia; los datos no verificados se mantienen como pendientes.",
-      "Desarrollé flujos de consulta desde la cámara y selección manual de vehículo, con una interfaz adaptable a móviles y escritorio.",
-    ],
-    technologies: ["React", "TypeScript", "Vite", "TensorFlow.js", "COCO-SSD", "Gemini", "Tavily", "Vercel"],
-    repository: "https://github.com/danielra123/detector-de-autos",
-  },
-  {
     title: "DataInsight Dashboard",
     context: "Convierte archivos CSV en indicadores y visualizaciones para revisar la calidad de los datos, identificar patrones y apoyar decisiones.",
     liveUrl: "https://datainsight-dashboard.vercel.app/",
@@ -174,6 +178,29 @@ export const projects: Project[] = [
     ],
     technologies: ["Angular", "FastAPI", "Python", "Pandas", "Render", "Vercel"],
     repository: "https://github.com/danielra123/datainsight-dashboard",
+  },
+  {
+    title: "Sistema de alertas tempranas de deserción estudiantil",
+    context: "Práctica profesional · Bienestar Universitario (UDIES), Universidad Santo Tomás",
+    bullets: [
+      "Continué el desarrollo y reestructuré un sistema de alertas tempranas de deserción estudiantil, reemplazando el seguimiento manual en hojas de Excel.",
+      "Implementé la carga y consolidación de información por estudiante (asistencia a UDIES, materias matriculadas, perdidas y canceladas) para identificar patrones de riesgo académico.",
+      "Construí un esquema de semaforización que visualiza en tiempo real el nivel de riesgo de deserción de cada estudiante, facilitando la priorización de casos.",
+      "Desarrollé el frontend con ASP.NET (Razor Pages/MVC) integrado al backend .NET, con persistencia en PostgreSQL y PHP en componentes adicionales.",
+    ],
+    technologies: [".NET", "ASP.NET (Razor Pages/MVC)", "PostgreSQL", "PHP"],
+  },
+  {
+    title: "Autoscope — Escáner automotriz",
+    context: "Aplicación web para identificar vehículos desde la cámara y consultar referencias técnicas del mercado colombiano.",
+    liveUrl: "https://detector-de-autos.vercel.app/",
+    bullets: [
+      "Implementé detección local de categorías de vehículos con TensorFlow.js y COCO-SSD, además de identificación opcional de marca y modelo a partir de un recorte de imagen.",
+      "Integré consultas a fuentes automotrices oficiales y especializadas para reunir datos técnicos con sus enlaces de referencia; los datos no verificados se mantienen como pendientes.",
+      "Desarrollé flujos de consulta desde la cámara y selección manual de vehículo, con una interfaz adaptable a móviles y escritorio.",
+    ],
+    technologies: ["React", "TypeScript", "Vite", "TensorFlow.js", "COCO-SSD", "Gemini", "Tavily", "Vercel"],
+    repository: "https://github.com/danielra123/detector-de-autos",
   },
   {
     title: "HRCATCH 2.0 — Gestión de Repuestos e Indicadores",
@@ -197,17 +224,6 @@ export const projects: Project[] = [
       "Cypress",
       "Git",
     ],
-  },
-  {
-    title: "Sistema de alertas tempranas de deserción estudiantil",
-    context: "Práctica profesional · Bienestar Universitario (UDIES), Universidad Santo Tomás",
-    bullets: [
-      "Continué el desarrollo y reestructuré un sistema de alertas tempranas de deserción estudiantil, reemplazando el seguimiento manual en hojas de Excel.",
-      "Implementé la carga y consolidación de información por estudiante (asistencia a UDIES, materias matriculadas, perdidas y canceladas) para identificar patrones de riesgo académico.",
-      "Construí un esquema de semaforización que visualiza en tiempo real el nivel de riesgo de deserción de cada estudiante, facilitando la priorización de casos.",
-      "Desarrollé el frontend con ASP.NET (Razor Pages/MVC) integrado al backend .NET, con persistencia en PostgreSQL y PHP en componentes adicionales.",
-    ],
-    technologies: [".NET", "ASP.NET (Razor Pages/MVC)", "PostgreSQL", "PHP"],
   },
 ];
 

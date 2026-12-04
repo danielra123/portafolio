@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { identity, navLinks } from "@/data/portfolio";
+import { cvOptions, identity, navLinks } from "@/data/portfolio";
 import { ThemeToggle } from "@/components/theme-toggle";
 
 export function Header() {
@@ -117,18 +117,22 @@ export function Header() {
                   {link.label}
                 </a>
               ))}
-              <div className="mt-2 pt-2 border-t border-border/50">
-                <a
-                  href={identity.cvHref}
-                  download
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="flex h-11 items-center justify-center gap-2 rounded-lg bg-accent text-accent-foreground font-semibold text-sm shadow-sm active:opacity-90"
-                >
-                  <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-                  </svg>
-                  Descargar CV (PDF)
-                </a>
+              <div className="mt-2 grid grid-cols-2 gap-2 border-t border-border/50 pt-3">
+                {cvOptions.map((cv) => (
+                  <a
+                    key={cv.href}
+                    href={cv.href}
+                    download
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="flex h-11 items-center justify-center gap-2 rounded-lg border border-border bg-surface text-foreground font-semibold text-sm shadow-sm hover:border-accent active:opacity-90"
+                    aria-label={`Descargar CV de ${cv.label} (PDF)`}
+                  >
+                    <svg className="h-4 w-4 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                    </svg>
+                    {cv.shortLabel}
+                  </a>
+                ))}
               </div>
             </div>
           </nav>

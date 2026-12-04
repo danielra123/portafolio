@@ -9,7 +9,7 @@ export function About() {
         <Reveal>
           <SectionHeading
             eyebrow="Perfil Profesional"
-            description="Conoce mi enfoque de trabajo y mi propuesta de valor como desarrollador de software."
+            description="Una trayectoria que conecta desarrollo de software, datos y visualización de información."
           >
             Sobre mí
           </SectionHeading>

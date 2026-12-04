@@ -23,9 +23,9 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Daniel Ramirez | Ingeniero de Sistemas",
+  title: "Daniel Ramirez | Ingeniero de Sistemas · Software y datos",
   description:
-    "Portafolio de Daniel Estiven Ramirez Muñoz, Ingeniero de Sistemas con experiencia en los sectores salud y educativo.",
+    "Portafolio de Daniel Estiven Ramirez Muñoz: desarrollo de software, APIs, bases de datos y proyectos de análisis de datos con Python.",
   authors: [{ name: "Daniel Estiven Ramirez Muñoz" }],
   keywords: [
     "Daniel Ramirez",
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
     "Colombia",
   ],
   openGraph: {
-    title: "Daniel Ramirez | Ingeniero de Sistemas",
+    title: "Daniel Ramirez | Ingeniero de Sistemas · Software y datos",
     description:
-      "Portafolio de Daniel Estiven Ramirez Muñoz, Ingeniero de Sistemas con experiencia en los sectores salud y educativo.",
+      "Portafolio de Daniel Estiven Ramirez Muñoz: desarrollo de software, APIs, bases de datos y proyectos de análisis de datos con Python.",
     locale: "es_CO",
     type: "website",
   },

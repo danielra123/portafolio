@@ -1,4 +1,4 @@
-import { heroPitch, identity } from "@/data/portfolio";
+import { cvOptions, heroPitch, identity } from "@/data/portfolio";
 
 export function Hero() {
   return (
@@ -57,32 +57,28 @@ export function Hero() {
 
             {/* Feature Pills */}
             <div className="mt-5 flex flex-wrap justify-center sm:justify-start gap-1.5 sm:gap-2 text-xs font-medium text-muted">
-              <span className="rounded-md border border-border/70 bg-surface/80 px-2.5 py-1">
-                🎓 Ingeniero de Sistemas Titulado
-              </span>
-              <span className="rounded-md border border-border/70 bg-surface/80 px-2.5 py-1">
-                💻 Angular 19 & Node.js
-              </span>
-              <span className="rounded-md border border-border/70 bg-surface/80 px-2.5 py-1">
-                ⚡ .NET & PostgreSQL
-              </span>
-              <span className="rounded-md border border-border/70 bg-surface/80 px-2.5 py-1">
-                🧪 Jest, Supertest & Cypress
-              </span>
+              <span className="rounded-md border border-border/70 bg-surface/80 px-2.5 py-1">Ingeniero de Sistemas</span>
+              <span className="rounded-md border border-border/70 bg-surface/80 px-2.5 py-1">Desarrollo web y APIs</span>
+              <span className="rounded-md border border-border/70 bg-surface/80 px-2.5 py-1">Python · Pandas · SQL</span>
+              <span className="rounded-md border border-border/70 bg-surface/80 px-2.5 py-1">Dashboards y análisis de datos</span>
             </div>
 
             {/* Action Buttons: Full width on mobile, inline on desktop */}
             <div className="mt-6 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto">
-              <a
-                href={identity.cvHref}
-                download
-                className="inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-accent px-6 text-sm font-semibold text-accent-foreground shadow-lg shadow-accent/25 transition-all hover:-translate-y-0.5 hover:shadow-xl active:scale-98"
-              >
-                <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-                </svg>
-                Descargar CV
-              </a>
+              {cvOptions.map((cv) => (
+                <a
+                  key={cv.href}
+                  href={cv.href}
+                  download
+                  aria-label={`Descargar CV de ${cv.label} (PDF)`}
+                  className="inline-flex h-12 items-center justify-center gap-2 rounded-xl border border-accent/40 bg-accent/10 px-4 text-sm font-semibold text-foreground shadow-sm transition-all hover:-translate-y-0.5 hover:border-accent hover:bg-accent/15 active:scale-98"
+                >
+                  <svg className="h-4 w-4 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                  </svg>
+                  {cv.shortLabel}
+                </a>
+              ))}
 
               <a
                 href="#experiencia"

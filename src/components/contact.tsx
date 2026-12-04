@@ -1,4 +1,4 @@
-import { identity } from "@/data/portfolio";
+import { cvOptions, identity } from "@/data/portfolio";
 import { Reveal } from "@/components/reveal";
 import { SectionHeading } from "@/components/section-heading";
 
@@ -103,19 +103,25 @@ export function Contact() {
                 ¿Prefieres revisar mi hoja de vida completa?
               </h3>
               <p className="mt-1 text-sm text-muted">
-                Descarga mi CV en formato PDF con el desglose detallado de proyectos, experiencia y tecnologías.
+                Elige la versión de mi hoja de vida que mejor se ajusta a la oportunidad.
               </p>
             </div>
-            <a
-              href={identity.cvHref}
-              download
-              className="inline-flex h-11 shrink-0 items-center justify-center gap-2 rounded-xl bg-accent px-5 text-sm font-semibold text-accent-foreground shadow-sm shadow-accent/30 hover:opacity-95 active:scale-98 transition-all"
-            >
-              <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-              </svg>
-              Descargar CV (PDF)
-            </a>
+            <div className="grid shrink-0 grid-cols-2 gap-2">
+              {cvOptions.map((cv) => (
+                <a
+                  key={cv.href}
+                  href={cv.href}
+                  download
+                  aria-label={`Descargar CV de ${cv.label} (PDF)`}
+                  className="inline-flex h-11 items-center justify-center gap-2 rounded-xl border border-accent/40 bg-accent/10 px-3 text-xs font-semibold text-foreground transition-colors hover:border-accent hover:bg-accent/15"
+                >
+                  <svg className="h-4 w-4 shrink-0 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                  </svg>
+                  {cv.shortLabel}
+                </a>
+              ))}
+            </div>
           </div>
         </Reveal>
       </div>
