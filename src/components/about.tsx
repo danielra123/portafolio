@@ -1,4 +1,4 @@
-import { aboutText, identity } from "@/data/portfolio";
+import { aboutText } from "@/data/portfolio";
 import { Reveal } from "@/components/reveal";
 import { SectionHeading } from "@/components/section-heading";
 
@@ -28,24 +28,36 @@ export function About() {
                 <h3 className="text-xs font-semibold uppercase tracking-wider text-muted">
                   Datos clave
                 </h3>
-                <dl className="mt-4 space-y-3.5 text-sm">
-                  <div>
-                    <dt className="text-xs text-muted">Ubicación</dt>
-                    <dd className="font-medium text-foreground">Bogotá, Colombia</dd>
+                <dl className="mt-4 space-y-4 text-sm">
+                  <div className="border-b border-border/70 pb-3">
+                    <dt className="text-[11px] font-semibold uppercase tracking-wide text-muted">Ubicación</dt>
+                    <dd className="mt-1 font-medium text-foreground">Bogotá, Colombia</dd>
                   </div>
-                  <div>
-                    <dt className="text-xs text-muted">Disponibilidad</dt>
-                    <dd className="font-medium text-emerald-600 dark:text-emerald-400">
-                      Inmediata (Remoto o Presencial)
+                  <div className="border-b border-border/70 pb-3">
+                    <dt className="text-[11px] font-semibold uppercase tracking-wide text-muted">Disponibilidad</dt>
+                    <dd className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 font-medium text-foreground">
+                      <span className="inline-flex items-center gap-1.5 text-emerald-700 dark:text-emerald-400">
+                        <span aria-hidden="true" className="h-2 w-2 rounded-full bg-emerald-500" />
+                        Inmediata
+                      </span>
+                      <span className="text-muted">·</span>
+                      <span>Remoto o presencial</span>
+                    </dd>
+                  </div>
+                  <div className="border-b border-border/70 pb-3">
+                    <dt className="text-[11px] font-semibold uppercase tracking-wide text-muted">Idiomas</dt>
+                    <dd className="mt-2 flex flex-wrap gap-2">
+                      <span className="rounded-md border border-border bg-background px-2 py-1 text-xs font-medium text-foreground">Español · Nativo</span>
+                      <span className="rounded-md border border-border bg-background px-2 py-1 text-xs font-medium text-foreground">Inglés · B1</span>
                     </dd>
                   </div>
                   <div>
-                    <dt className="text-xs text-muted">Idiomas</dt>
-                    <dd className="font-medium text-foreground">{identity.languages}</dd>
-                  </div>
-                  <div>
-                    <dt className="text-xs text-muted">Metodologías</dt>
-                    <dd className="font-medium text-foreground">Scrum, Agile, Git Flow</dd>
+                    <dt className="text-[11px] font-semibold uppercase tracking-wide text-muted">Metodologías</dt>
+                    <dd className="mt-2 flex flex-wrap gap-2">
+                      {["Scrum", "Agile", "Git Flow"].map((method) => (
+                        <span key={method} className="rounded-md bg-accent/10 px-2 py-1 text-xs font-medium text-accent">{method}</span>
+                      ))}
+                    </dd>
                   </div>
                 </dl>
               </div>

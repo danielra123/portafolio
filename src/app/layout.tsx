@@ -2,8 +2,6 @@ import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
-import { IntroSplash } from "@/components/intro-splash";
-import { SeasonalDecorations } from "@/components/seasonal-decorations";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -19,7 +17,7 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   maximumScale: 5,
-  themeColor: "#070b14",
+  themeColor: "#101817",
 };
 
 export const metadata: Metadata = {
@@ -52,7 +50,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es" className="dark" style={{ colorScheme: "dark" }} suppressHydrationWarning>
+    <html lang="es" className="dark" suppressHydrationWarning>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased bg-ambient-grid min-h-screen`}
       >
@@ -60,10 +58,8 @@ export default function RootLayout({
           attribute="class"
           defaultTheme="dark"
           enableSystem={false}
-          storageKey="daniel-portfolio-theme-v2"
+          storageKey="daniel-portfolio-theme-v4"
         >
-          <IntroSplash />
-          <SeasonalDecorations />
           {children}
         </ThemeProvider>
       </body>

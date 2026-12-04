@@ -56,7 +56,7 @@ export function Contact() {
         <Reveal>
           <SectionHeading
             eyebrow="Canales de Comunicación"
-            description="¿Buscas un desarrollador Full Stack para tu proyecto o empresa? Hablemos."
+            description="¿Tienes una oportunidad en desarrollo de software, datos o analítica? Hablemos."
           >
             Contacto Directo
           </SectionHeading>

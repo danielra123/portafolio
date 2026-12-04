@@ -11,7 +11,7 @@ export function SectionHeading({ children, eyebrow, description }: SectionHeadin
     <div className="mb-8">
       {eyebrow && (
         <span className="inline-flex items-center gap-1.5 rounded-full border border-accent/20 bg-accent/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-accent">
-          <span className="h-1.5 w-1.5 rounded-full bg-accent animate-pulse" />
+          <span className="h-1.5 w-1.5 rounded-full bg-accent" />
           {eyebrow}
         </span>
       )}

@@ -3,48 +3,48 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --background: #070b14;
-  --foreground: #f1f5f9;
-  --surface: #0e1526;
-  --surface-hover: #162035;
-  --border: #1e293b;
-  --border-focus: #38bdf8;
-  --muted: #94a3b8;
-  --accent: #38bdf8;
-  --accent-foreground: #070b14;
-  --accent-glow: rgba(56, 189, 248, 0.18);
-  --card-bg: rgba(14, 21, 38, 0.75);
-  --card-border: rgba(30, 41, 59, 0.8);
+  --background: #f7f8f6;
+  --foreground: #182321;
+  --surface: #ffffff;
+  --surface-hover: #f1f5f3;
+  --border: #dce5e1;
+  --border-focus: #0f766e;
+  --muted: #5d6d68;
+  --accent: #0f766e;
+  --accent-foreground: #ffffff;
+  --accent-glow: rgba(15, 118, 110, 0.12);
+  --card-bg: #ffffff;
+  --card-border: rgba(220, 229, 225, 0.95);
 }
 
 .light {
-  --background: #f8fafc;
-  --foreground: #0f172a;
+  --background: #f7f8f6;
+  --foreground: #182321;
   --surface: #ffffff;
-  --surface-hover: #f1f5f9;
-  --border: #e2e8f0;
-  --border-focus: #38bdf8;
-  --muted: #64748b;
-  --accent: #0284c7;
+  --surface-hover: #f1f5f3;
+  --border: #dce5e1;
+  --border-focus: #0f766e;
+  --muted: #5d6d68;
+  --accent: #0f766e;
   --accent-foreground: #ffffff;
-  --accent-glow: rgba(2, 132, 199, 0.15);
-  --card-bg: rgba(255, 255, 255, 0.85);
-  --card-border: rgba(226, 232, 240, 0.9);
+  --accent-glow: rgba(15, 118, 110, 0.12);
+  --card-bg: #ffffff;
+  --card-border: rgba(220, 229, 225, 0.95);
 }
 
 .dark {
-  --background: #070b14;
-  --foreground: #f1f5f9;
-  --surface: #0e1526;
-  --surface-hover: #162035;
-  --border: #1e293b;
-  --border-focus: #38bdf8;
-  --muted: #94a3b8;
-  --accent: #38bdf8;
-  --accent-foreground: #070b14;
-  --accent-glow: rgba(56, 189, 248, 0.18);
-  --card-bg: rgba(14, 21, 38, 0.75);
-  --card-border: rgba(30, 41, 59, 0.8);
+  --background: #101817;
+  --foreground: #e8efec;
+  --surface: #17211f;
+  --surface-hover: #202d2a;
+  --border: #30413c;
+  --border-focus: #5eead4;
+  --muted: #a0b1ab;
+  --accent: #5eead4;
+  --accent-foreground: #10201d;
+  --accent-glow: rgba(94, 234, 212, 0.15);
+  --card-bg: #17211f;
+  --card-border: rgba(48, 65, 60, 0.95);
 }
 
 @theme inline {
@@ -84,38 +84,33 @@ body {
   outline-offset: 2px;
 }
 
-/* Ambient background effect */
+/* Subtle page background for a restrained, professional first impression. */
 .bg-ambient-grid {
-  background-image: 
-    radial-gradient(circle at 50% -10%, rgba(56, 189, 248, 0.15) 0%, transparent 55%),
-    radial-gradient(circle at 90% 25%, rgba(99, 102, 241, 0.08) 0%, transparent 40%),
-    radial-gradient(circle at 10% 40%, rgba(14, 165, 233, 0.06) 0%, transparent 40%);
+  background-image: radial-gradient(circle at 18% 0%, rgba(15, 118, 110, 0.07), transparent 38%);
 }
 
-.light .bg-ambient-grid {
-  background-image: radial-gradient(circle at 50% 0%, var(--accent-glow) 0%, transparent 65%);
+.dark .bg-ambient-grid {
+  background-image: radial-gradient(circle at 18% 0%, rgba(94, 234, 212, 0.08), transparent 40%);
 }
 
-/* Modern Card with Glassmorphism */
+/* Flat cards keep content crisp and make project details easy to scan. */
 .glass-card {
   background: var(--card-bg);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--card-border);
-  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.035);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .glass-card:hover {
-  border-color: rgba(56, 189, 248, 0.45);
-  transform: translateY(-2px);
-  box-shadow: 0 12px 24px -10px var(--accent-glow);
+  border-color: color-mix(in srgb, var(--accent) 35%, var(--border));
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.06);
 }
 
-/* Gradient Text */
+/* Accent names with a single color for contrast and restraint. */
 .text-gradient {
-  background: linear-gradient(135deg, #38bdf8 0%, #60a5fa 50%, #818cf8 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--accent);
+  background: none;
+  -webkit-text-fill-color: currentColor;
 }
 
 .light .text-gradient {

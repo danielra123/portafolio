@@ -75,10 +75,10 @@ export function Stack() {
       <div className="mx-auto max-w-5xl px-4 sm:px-6">
         <Reveal>
           <SectionHeading
-            eyebrow="Habilidades Técnicas"
-            description="Tecnologías y prácticas que aplico al desarrollo de software y al trabajo con datos."
+            eyebrow="Conocimientos aplicados"
+            description="Una selección breve de las herramientas que ya uso en proyectos de software y datos."
           >
-            Stack & Competencias
+            Tecnologías
           </SectionHeading>
         </Reveal>
 

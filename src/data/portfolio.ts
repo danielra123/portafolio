@@ -29,6 +29,7 @@ export type SkillCategory = {
 
 export type Project = {
   title: string;
+  category: string;
   context: string;
   bullets: string[];
   technologies: string[];
@@ -64,6 +65,7 @@ export const identity: Identity = {
 export type CvOption = {
   label: string;
   shortLabel: string;
+  description: string;
   href: string;
 };
 
@@ -71,30 +73,33 @@ export const cvOptions: CvOption[] = [
   {
     label: "Desarrollo de software",
     shortLabel: "CV · Software",
+    description: "Experiencia en desarrollo full stack, APIs, bases de datos y pruebas.",
     href: "/CV-Daniel-Ramirez.pdf",
   },
   {
     label: "Datos e ingeniería de datos",
     shortLabel: "CV · Datos",
+    description: "Experiencia en integración, procesamiento y visualización de datos.",
     href: "/CV-Daniel-Ramirez-Datos.pdf",
   },
 ];
 
 export const heroPitch: string[] = [
-  "Combino desarrollo de aplicaciones, APIs y bases de datos con procesamiento y visualización de datos. En DataInsight, construí un flujo para analizar archivos CSV con Python y Pandas.",
-  "Quiero seguir desarrollándome en ciencia de datos y crear productos confiables que conviertan información en decisiones, respaldados por ingeniería de software.",
+  "Desarrollo aplicaciones full stack, APIs y bases de datos, y también construyo soluciones para procesar y visualizar información. En DataInsight integré una API en Python con Pandas y un dashboard para analizar archivos CSV.",
+  "Me interesa aportar en equipos de desarrollo de software, analítica o datos, creando productos útiles y confiables. Continúo fortaleciendo mis conocimientos en ciencia de datos y aplico buenas prácticas de ingeniería en cada proyecto.",
 ];
 
 export const aboutText: string =
-  "Soy Ingeniero de Sistemas con experiencia práctica en desarrollo full stack, APIs y bases de datos relacionales. En proyectos académicos y profesionales, he trabajado con indicadores y dashboards, consolidación de información y análisis de archivos CSV con Python y Pandas. Mi perfil conecta ingeniería de software con analítica de datos; ahora estoy ampliando mi formación en ciencia de datos.";
+  "Soy Ingeniero de Sistemas con experiencia práctica en desarrollo full stack, APIs y bases de datos relacionales. También he trabajado con consolidación de información, indicadores y dashboards, y con procesamiento de archivos CSV usando Python y Pandas. Mi perfil combina ingeniería de software y analítica de datos: puedo aportar en equipos de desarrollo, soluciones de datos o proyectos que integren ambos campos. Actualmente continúo ampliando mis conocimientos en IA generativa, desarrollo asistido por IA (vibe coding), análisis de datos y plataformas en la nube como AWS, Microsoft Azure y Google Cloud.";
 
 export const navLinks: NavLink[] = [
-  { href: "#sobre-mi", label: "Sobre mí" },
-  { href: "#stack", label: "Tecnologías" },
-  { href: "#proyectos", label: "Proyectos" },
-  { href: "#experiencia", label: "Experiencia" },
-  { href: "#educacion", label: "Educación" },
-  { href: "#contacto", label: "Contacto" },
+  { href: "/#sobre-mi", label: "Sobre mí" },
+  { href: "/#stack", label: "Tecnologías" },
+  { href: "/#proyectos", label: "Proyectos" },
+  { href: "/#experiencia", label: "Experiencia" },
+  { href: "/#educacion", label: "Educación" },
+  { href: "/#contacto", label: "Contacto" },
+  { href: "/mas", label: "Más" },
 ];
 
 export const socialLinks: SocialLink[] = [
@@ -169,6 +174,7 @@ export const skillCategories: SkillCategory[] = [
 export const projects: Project[] = [
   {
     title: "DataInsight Dashboard",
+    category: "Datos y analítica",
     context: "Convierte archivos CSV en indicadores y visualizaciones para revisar la calidad de los datos, identificar patrones y apoyar decisiones.",
     liveUrl: "https://datainsight-dashboard.vercel.app/",
     bullets: [
@@ -177,10 +183,10 @@ export const projects: Project[] = [
       "Implementé aislamiento por sesión de navegador para que diferentes usuarios analicen sus propios CSV sin mezclar datasets. El frontend está desplegado en Vercel y la API en Render.",
     ],
     technologies: ["Angular", "FastAPI", "Python", "Pandas", "Render", "Vercel"],
-    repository: "https://github.com/danielra123/datainsight-dashboard",
   },
   {
     title: "Sistema de alertas tempranas de deserción estudiantil",
+    category: "Software y análisis de datos",
     context: "Práctica profesional · Bienestar Universitario (UDIES), Universidad Santo Tomás",
     bullets: [
       "Continué el desarrollo y reestructuré un sistema de alertas tempranas de deserción estudiantil, reemplazando el seguimiento manual en hojas de Excel.",
@@ -192,6 +198,7 @@ export const projects: Project[] = [
   },
   {
     title: "Autoscope — Escáner automotriz",
+    category: "Desarrollo e inteligencia artificial",
     context: "Aplicación web para identificar vehículos desde la cámara y consultar referencias técnicas del mercado colombiano.",
     liveUrl: "https://detector-de-autos.vercel.app/",
     bullets: [
@@ -204,6 +211,7 @@ export const projects: Project[] = [
   },
   {
     title: "HRCATCH 2.0 — Gestión de Repuestos e Indicadores",
+    category: "Software empresarial",
     context: "Pasantía profesional · Hospital Universitario San Rafael de Tunja (HUSRT)",
     bullets: [
       "Diseñé y desarrollé el módulo de Gestión de Repuestos: 4 tablas relacionales en MariaDB, CRUD, control de stock con alertas automáticas por umbral mínimo, auditoría inmutable de cambios y exportación PDF/CSV.",
