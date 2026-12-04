@@ -31,7 +31,7 @@ export function Footer() {
           </div>
 
           <a
-            href="#top"
+            href="/#top"
             aria-label="Volver arriba"
             className="inline-flex h-9 items-center gap-1.5 rounded-lg border border-border bg-surface px-3 text-xs font-semibold text-muted hover:border-accent hover:text-foreground active:scale-95 transition-all"
           >

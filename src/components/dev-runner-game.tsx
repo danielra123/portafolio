@@ -14,8 +14,8 @@ type Particle = { x: number; y: number; vx: number; vy: number; color: string; l
 const LEVEL_CONFIGS = [
   {
     level: 1,
-    title: "Nivel 1: Frontend & UI (Angular 19)",
-    desc: "Recolecta los componentes y Signals mientras esquivas los Syntax Errors.",
+    title: "Nivel 1: Aplicaciones y dashboards",
+    desc: "Construye una interfaz clara y conecta sus componentes con indicadores visuales.",
     themeColor: "#38bdf8",
     bgColor: "#091322",
     goalLabel: "npm run build ✓",
@@ -42,8 +42,8 @@ const LEVEL_CONFIGS = [
   },
   {
     level: 2,
-    title: "Nivel 2: Backend & APIs (Node.js & Express)",
-    desc: "Construye endpoints seguros y tokens JWT sorteando Errores 500.",
+    title: "Nivel 2: APIs e integración de información",
+    desc: "Conecta servicios, valida archivos e integra datos mediante APIs confiables.",
     themeColor: "#10b981",
     bgColor: "#071914",
     goalLabel: "API Gateway 200 OK",
@@ -56,10 +56,10 @@ const LEVEL_CONFIGS = [
       { x: 660, y: 240, w: 120, h: 18 },
     ] as Platform[],
     collectibles: [
-      { x: 160, y: 235, collected: false, label: "JWT Token", icon: "🔑" },
-      { x: 290, y: 165, collected: false, label: "REST API", icon: "🌐" },
-      { x: 550, y: 155, collected: false, label: "Sequelize", icon: "🔗" },
-      { x: 710, y: 205, collected: false, label: "Rollback", icon: "🛡️" },
+      { x: 160, y: 235, collected: false, label: "REST API", icon: "🌐" },
+      { x: 290, y: 165, collected: false, label: "CSV", icon: "📄" },
+      { x: 550, y: 155, collected: false, label: "Validación", icon: "🔎" },
+      { x: 710, y: 205, collected: false, label: "JWT", icon: "🔑" },
     ] as Collectible[],
     enemies: [
       { x: 200, y: 326, w: 24, h: 24, vx: 1.5, minX: 100, maxX: 340, alive: true, label: "500" },
@@ -70,8 +70,8 @@ const LEVEL_CONFIGS = [
   },
   {
     level: 3,
-    title: "Nivel 3: Bases de Datos (PostgreSQL & MariaDB)",
-    desc: "Consolida tablas y transacciones ACID sin fugas de memoria.",
+    title: "Nivel 3: Bases de datos y calidad",
+    desc: "Consolida información en tablas confiables y cuida la consistencia de cada registro.",
     themeColor: "#f59e0b",
     bgColor: "#191307",
     goalLabel: "DB Migrations ✓",
@@ -99,8 +99,37 @@ const LEVEL_CONFIGS = [
   },
   {
     level: 4,
-    title: "Nivel 4: Cloud & Producción (AWS & CI/CD)",
-    desc: "El desafío final: despliega contenedores Docker y alcanza el servidor en producción.",
+    title: "Nivel 4: Análisis con Python y Pandas",
+    desc: "Procesa un conjunto de datos, encuentra patrones y convierte los resultados en indicadores.",
+    themeColor: "#f59e0b",
+    bgColor: "#191307",
+    goalLabel: "DASHBOARD LISTO ✓",
+    platforms: [
+      { x: 0, y: 350, w: 900, h: 50 },
+      { x: 110, y: 290, w: 80, h: 18, type: "accent" },
+      { x: 220, y: 230, w: 90, h: 18 },
+      { x: 350, y: 170, w: 100, h: 18, type: "accent" },
+      { x: 480, y: 230, w: 90, h: 18 },
+      { x: 610, y: 280, w: 100, h: 18, type: "accent" },
+      { x: 740, y: 220, w: 110, h: 18 },
+    ] as Platform[],
+    collectibles: [
+      { x: 145, y: 255, collected: false, label: "Python", icon: "🐍" },
+      { x: 260, y: 195, collected: false, label: "Pandas", icon: "🐼" },
+      { x: 395, y: 135, collected: false, label: "Indicadores", icon: "📊" },
+      { x: 650, y: 245, collected: false, label: "Insights", icon: "💡" },
+    ] as Collectible[],
+    enemies: [
+      { x: 250, y: 326, w: 24, h: 24, vx: 1.6, minX: 120, maxX: 400, alive: true, label: "NaN" },
+      { x: 520, y: 326, w: 24, h: 24, vx: 1.8, minX: 430, maxX: 720, alive: true, label: "Outlier" },
+    ] as Enemy[],
+    goalX: 810,
+    goalY: 280,
+  },
+  {
+    level: 5,
+    title: "Nivel 5: Integración y despliegue",
+    desc: "El desafío final: publica una solución que conecte aplicación, API y análisis de datos.",
     themeColor: "#818cf8",
     bgColor: "#0d0e25",
     goalLabel: "🚀 PRODUCCIÓN",
@@ -114,10 +143,10 @@ const LEVEL_CONFIGS = [
       { x: 760, y: 230, w: 100, h: 18, type: "accent" },
     ] as Platform[],
     collectibles: [
-      { x: 140, y: 245, collected: false, label: "Docker", icon: "🐳" },
-      { x: 275, y: 175, collected: false, label: "AWS EC2", icon: "☁️" },
-      { x: 545, y: 165, collected: false, label: "CI/CD", icon: "⚙️" },
-      { x: 685, y: 125, collected: false, label: "Release", icon: "🏆" },
+      { x: 140, y: 245, collected: false, label: "Aplicación", icon: "💻" },
+      { x: 275, y: 175, collected: false, label: "API", icon: "🔌" },
+      { x: 545, y: 165, collected: false, label: "Dashboard", icon: "📈" },
+      { x: 685, y: 125, collected: false, label: "Producción", icon: "🚀" },
     ] as Collectible[],
     enemies: [
       { x: 180, y: 326, w: 24, h: 24, vx: 1.9, minX: 80, maxX: 350, alive: true, label: "Conflict" },
@@ -669,7 +698,7 @@ export function DevRunnerGame() {
       ctx.textAlign = "left";
       ctx.fillText(`PUNTAJE: ${score}`, 20, 26);
       ctx.textAlign = "right";
-      ctx.fillText(`NIVEL ${currentLevelIdx + 1}/4`, canvas.width - 20, 26);
+      ctx.fillText(`NIVEL ${currentLevelIdx + 1}/${LEVEL_CONFIGS.length}`, canvas.width - 20, 26);
     };
 
     animId = requestAnimationFrame(loop);
@@ -682,10 +711,10 @@ export function DevRunnerGame() {
         <Reveal>
           <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
             <SectionHeading
-              eyebrow="Modo Arcade Interactivo"
-              description="Acompaña a Daniel en un recorrido por las cuatro etapas del desarrollo Full Stack: análisis, diseño, desarrollo y despliegue."
+              eyebrow="Experiencia interactiva"
+              description="Un recorrido que une desarrollo de aplicaciones, integración de datos, análisis con Python y puesta en producción."
             >
-              Dev Runner: La Ruta del Desarrollador
+              Dev Runner: Software + Datos
             </SectionHeading>
 
             <button
@@ -693,7 +722,7 @@ export function DevRunnerGame() {
               onClick={() => setIsExpanded(!isExpanded)}
               className="inline-flex h-11 shrink-0 items-center justify-center gap-2 rounded-xl border border-accent/40 bg-accent/10 px-5 text-sm font-semibold text-accent transition-all hover:bg-accent hover:text-accent-foreground active:scale-95"
             >
-              <span>{isExpanded ? "Ocultar Juego" : "🎮 Jugar Desafío (4 Niveles)"}</span>
+              <span>{isExpanded ? "Ocultar Juego" : "🎮 Jugar Desafío (5 niveles)"}</span>
             </button>
           </div>
 
@@ -740,10 +769,10 @@ export function DevRunnerGame() {
                         <span>🎮</span> Modo Arcade
                       </span>
                       <h3 className="text-lg sm:text-2xl font-bold text-white tracking-tight">
-                        Dev Runner: Full Stack Quest
+                        Dev Runner: Software + Datos
                       </h3>
                       <p className="text-xs sm:text-sm text-slate-300 max-w-xs sm:max-w-sm">
-                        Ayuda a Daniel a completar los cuatro niveles del ciclo de desarrollo de software y alcanzar producción.
+                        Recorre cinco niveles que conectan aplicaciones, APIs, bases de datos, análisis con Python y despliegue.
                       </p>
 
                       <div className="hidden sm:flex items-center justify-center gap-2 text-xs text-slate-400">
@@ -760,7 +789,7 @@ export function DevRunnerGame() {
                         onClick={startGame}
                         className="mt-1 sm:mt-2 inline-flex h-11 sm:h-12 items-center justify-center gap-2 rounded-xl bg-accent px-7 sm:px-8 text-xs sm:text-sm font-bold text-accent-foreground shadow-lg shadow-accent/40 hover:scale-105 active:scale-95 transition-all"
                       >
-                        ¡Iniciar Nivel 1!
+                      ¡Iniciar recorrido!
                       </button>
                     </div>
                   </div>
@@ -811,10 +840,10 @@ export function DevRunnerGame() {
                   <div className="absolute inset-0 flex flex-col items-center justify-center bg-black/90 p-4 text-center backdrop-blur-md z-20">
                     <span className="text-3xl sm:text-4xl">🚀🏆</span>
                     <h3 className="mt-1.5 text-xl sm:text-2xl font-bold text-gradient">
-                      ¡Despliegue Exitoso!
+                      ¡Solución integrada desplegada!
                     </h3>
                     <p className="mt-1 text-xs sm:text-sm text-slate-200 max-w-sm">
-                      Completaste los 4 niveles: Frontend, Backend, DB y AWS. Puntaje: <strong className="text-accent">{score} pts</strong>
+                      Completaste la ruta de software y datos. Puntaje: <strong className="text-accent">{score} pts</strong>
                     </p>
                     <div className="mt-4 flex flex-wrap justify-center gap-2.5">
                       <button
@@ -825,11 +854,11 @@ export function DevRunnerGame() {
                         Jugar de nuevo
                       </button>
                       <a
-                        href="#contacto"
+                        href="/#contacto"
                         onClick={() => setIsExpanded(false)}
                         className="inline-flex h-10 sm:h-11 items-center justify-center rounded-xl bg-accent px-4 text-xs sm:text-sm font-semibold text-accent-foreground shadow-lg shadow-accent/30 active:scale-95 transition-all"
                       >
-                        Contratar a Daniel
+                        Volver al portafolio
                       </a>
                     </div>
                   </div>

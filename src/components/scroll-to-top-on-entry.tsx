@@ -10,15 +10,14 @@ export function ScrollToTopOnEntry() {
     window.history.scrollRestoration = "manual";
     document.documentElement.style.scrollBehavior = "auto";
 
-    if (window.location.hash) {
-      window.history.replaceState(
-        window.history.state,
-        "",
-        window.location.pathname + window.location.search,
-      );
-    }
+    const hash = window.location.hash;
+    const target = hash ? document.getElementById(decodeURIComponent(hash.slice(1))) : null;
 
-    window.scrollTo(0, 0);
+    if (target) {
+      target.scrollIntoView();
+    } else {
+      window.scrollTo(0, 0);
+    }
     document.documentElement.style.scrollBehavior = previousScrollBehavior;
 
     return () => {

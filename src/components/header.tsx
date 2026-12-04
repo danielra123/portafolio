@@ -14,7 +14,7 @@ export function Header() {
         <div className="flex h-16 items-center justify-between gap-3">
           {/* Logo / Monogram */}
           <Link
-            href="#top"
+            href="/#top"
             className="group flex items-center gap-2.5 transition-transform active:scale-95"
             onClick={() => setMobileMenuOpen(false)}
           >
@@ -38,7 +38,7 @@ export function Header() {
                 {identity.name}
               </span>
               <span className="text-[11px] text-muted -mt-0.5">
-                Ingeniero de Sistemas
+                Software · Datos
               </span>
             </div>
           </Link>
@@ -58,16 +58,14 @@ export function Header() {
             </nav>
 
             <div className="ml-3 h-5 w-px bg-border/80" />
-
             <div className="ml-3 flex items-center">
               <ThemeToggle />
             </div>
           </div>
 
-          {/* Mobile Right Controls: Theme Toggle + Hamburger */}
+          {/* Mobile navigation control */}
           <div className="flex items-center gap-2 md:hidden">
             <ThemeToggle />
-
             <button
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
