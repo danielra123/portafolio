@@ -4,7 +4,7 @@ export function Hero() {
   return (
     <section id="hero" aria-label="Presentación" className="relative overflow-hidden py-14 sm:py-20 lg:py-24">
       <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-[minmax(0,1fr)_320px] lg:gap-16">
-        <div className="order-2 text-center sm:text-left lg:order-1">
+        <div className="order-1 text-center sm:text-left lg:order-1">
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">
             Desarrollo de software <span className="px-1 text-muted">/</span> Datos y analítica
           </p>
@@ -52,7 +52,7 @@ export function Hero() {
           <p className="mt-5 text-sm text-muted">Bogotá, Colombia · Disponible para oportunidades remotas y presenciales</p>
         </div>
 
-        <div className="relative order-1 mx-auto w-full max-w-[220px] sm:max-w-[260px] lg:order-2 lg:max-w-none">
+        <div className="relative order-2 mx-auto w-full max-w-[220px] sm:max-w-[260px] lg:order-2 lg:max-w-none">
           <div className="overflow-hidden rounded-2xl border border-border bg-surface shadow-xl shadow-slate-900/5">
             <img src="/daniel-ramirez.jpg" alt={identity.name} className="aspect-[4/5] w-full object-cover object-top" />
           </div>
